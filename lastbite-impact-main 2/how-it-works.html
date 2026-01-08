@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LastBite | How it Works</title>
+  <meta name="description" content="How LastBite works for customers and partner businesses: surplus listings near closing, big discounts, pickup/delivery, and impact tracking." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="LastBite home">
+        <img class="logoImg" src="assets/lastbite.png" alt="LastBite" />
+        <span class="brandText">
+          <strong>LastBite</strong>
+          <small>How it Works</small>
+        </span>
+      </a>
+
+      <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+        <span class="sr">Open menu</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse Deals</a>
+        <a class="isActive" href="how-it-works.html">How it Works</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="impact.html">Impact Tracker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container heroGrid">
+        <div>
+          <p class="kicker">Simple flow, closing-time focused</p>
+          <h1>Surplus in. Discounts out.<br/>Waste down.</h1>
+          <p class="lead">
+            LastBite is not a full-menu delivery app. Partners list end-of-day surplus near closing time.
+            Customers reserve quickly at a discount, then pick up or receive delivery in a short window.
+          </p>
+
+          <div class="heroActions">
+            <a class="btn btnPrimary" href="browse.html">Browse demo deals</a>
+            <a class="btn btnGhost" href="impact.html">See impact tracking</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sectionHead">
+            <h2 style="margin:0 0 6px; font-size:22px;">Why closing-time matters</h2>
+            <p class="muted">This is the lowest-friction moment to rescue surplus.</p>
+          </div>
+          <ul class="list">
+            <li>Kitchen output is already complete for the day.</li>
+            <li>Surplus is known, so listings are accurate.</li>
+            <li>Pickup windows are short and predictable.</li>
+            <li>Delivery batching is easier off-peak.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>For customers</h2>
+          <p class="muted">Reserve surplus at a discount and track your impact.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="stepNum">1</div>
+            <h3>Browse</h3>
+            <p>See surplus deals by partner and product type. Listings appear near closing time.</p>
+          </article>
+
+          <article class="step">
+            <div class="stepNum">2</div>
+            <h3>Reserve & pay</h3>
+            <p>Pay in-app to lock it in. Surplus sells out quickly, so reservations prevent waste.</p>
+          </article>
+
+          <article class="step">
+            <div class="stepNum">3</div>
+            <h3>Pickup or delivery</h3>
+            <p>Collect in a short pickup window or receive delivery when available in the same window.</p>
+          </article>
+
+          <article class="step">
+            <div class="stepNum">4</div>
+            <h3>Track impact</h3>
+            <p>See estimated meals rescued, food saved, and CO₂ avoided — plus your savings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>For partners</h2>
+          <p class="muted">Turn surplus into revenue with minimal effort.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Partner benefits</h3>
+            <ul class="list">
+              <li><strong>Incremental revenue</strong> from surplus items that would be discarded.</li>
+              <li><strong>Less waste</strong> and fewer disposal costs.</li>
+              <li><strong>Brand lift</strong> by participating in a waste-reduction program.</li>
+              <li><strong>Operationally simple</strong>: listings are clustered at closing time.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">How listing works</h3>
+            <ul class="list">
+              <li>Set a pickup window and surplus quantity.</li>
+              <li>Choose discount level (typical 40–70%).</li>
+              <li>Orders are confirmed and paid in-app.</li>
+              <li>Hand off at pickup, or to LastBite delivery in the same window.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:14px;">
+          <div>
+            <strong>Operational principle:</strong>
+            <p class="muted">
+              LastBite is designed to be “add-on easy” — no disruption to peak service hours.
+            </p>
+          </div>
+          <a class="btn btnGhost" href="mission.html">Why we exist</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footGrid">
+      <div class="footBrand">
+        <img class="logoImg" src="assets/lastbite.png" alt="LastBite" />
+        <div>
+          <strong>LastBite</strong>
+          <div class="muted">Surplus-only. Impact-first.</div>
+        </div>
+      </div>
+
+      <div class="footLinks">
+        <a href="browse.html">Browse Deals</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="impact.html">Impact</a>
+      </div>
+
+      <div class="fine">© <span id="year"></span> LastBite.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

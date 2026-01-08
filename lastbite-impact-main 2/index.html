@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LastBite | Home</title>
+  <meta name="description" content="LastBite is an end-of-day surplus food platform: 40–70% off pickup or delivery, reducing food waste and donating 5% of profits to WFP." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="LastBite home">
+        <img class="logoImg" src="assets/lastbite.png" alt="LastBite" />
+        <span class="brandText">
+          <strong>LastBite</strong>
+          <small>Save food. Save money.</small>
+        </span>
+      </a>
+
+      <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+        <span class="sr">Open menu</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Primary">
+        <a class="isActive" href="index.html">Home</a>
+        <a href="browse.html">Browse Deals</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="impact.html">Impact Tracker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container heroGrid">
+        <div>
+          <p class="kicker">End-of-day discounted food platform</p>
+          <h1>Big discounts on surplus food.<br/>Real impact, built in.</h1>
+          <p class="lead">
+            LastBite helps restaurants, cafés, and bakeries sell end-of-day surplus for
+            <strong>40–70% off</strong>. Customers get affordable meals for pickup or delivery,
+            and perfectly good food avoids the bin.
+          </p>
+
+          <div class="heroBadges" role="list">
+            <span class="badge">Surplus-only marketplace</span>
+            <span class="badge">Closing-time pickup/delivery</span>
+            <span class="badge">5% of profits donated to WFP</span>
+          </div>
+
+          <div class="heroActions">
+            <a class="btn btnPrimary" href="browse.html">Browse demo deals</a>
+            <a class="btn btnGhost" href="how-it-works.html">See how it works</a>
+          </div>
+
+          <p class="fine">
+            This website is a product prototype: the deals and impact totals are demo data for design/testing.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="sectionHead">
+            <h2 style="margin:0 0 6px; font-size:22px;">What you get with LastBite</h2>
+            <p class="muted">Fast, simple, and focused on surplus — not full menus.</p>
+          </div>
+
+          <ul class="list">
+            <li><strong>Guaranteed discounts:</strong> typically 40–70% off.</li>
+            <li><strong>Clear pickup windows:</strong> timed around partner closing hours.</li>
+            <li><strong>Filters that matter:</strong> vegetarian options, nut-free notes, and more.</li>
+            <li><strong>Impact tracking:</strong> estimated food and CO₂ saved per order.</li>
+            <li><strong>Social enterprise:</strong> 5% of profits donated to the UN World Food Programme (WFP).</li>
+          </ul>
+
+          <div style="margin-top:14px;">
+            <a class="btn btnPrimary" href="impact.html" style="width:100%;">View Impact Tracker</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>Impact totals (demo)</h2>
+          <p class="muted">Example totals shown the way they would appear once LastBite is live.</p>
+        </div>
+
+        <div class="tiles">
+          <div class="tile">
+            <div class="tileTop">
+              <div class="big"><span data-count data-target="12500">0</span></div>
+              <div class="unit">meals</div>
+            </div>
+            <div class="tileLabel">Meals rescued</div>
+            <div class="tileNote">Surplus meals sold instead of wasted.</div>
+          </div>
+
+          <div class="tile">
+            <div class="tileTop">
+              <div class="big"><span data-count data-target="47000">0</span></div>
+              <div class="unit">kg</div>
+            </div>
+            <div class="tileLabel">Food saved</div>
+            <div class="tileNote">Estimated weight of rescued surplus items.</div>
+          </div>
+
+          <div class="tile">
+            <div class="tileTop">
+              <div class="big"><span data-count data-target="31000">0</span></div>
+              <div class="unit">kg CO₂</div>
+            </div>
+            <div class="tileLabel">CO₂ avoided</div>
+            <div class="tileNote">Estimated emissions avoided from landfill waste.</div>
+          </div>
+
+          <div class="tile">
+            <div class="tileTop">
+              <div class="big">$<span data-count data-target="280000">0</span></div>
+              <div class="unit">CAD</div>
+            </div>
+            <div class="tileLabel">Customer savings</div>
+            <div class="tileNote">Discounted price compared to typical menu value.</div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:14px;">
+          <div>
+            <strong>Why this matters:</strong>
+            <p class="muted">
+              Food waste is an environmental and affordability problem. LastBite turns end-of-day surplus into
+              low-cost meals while helping merchants earn incremental revenue.
+            </p>
+          </div>
+          <a class="btn btnGhost" href="mission.html">Read our mission</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>Get early access</h2>
+          <p class="muted">Join the beta list to receive launch updates and early access.</p>
+        </div>
+
+        <div class="card">
+          <form id="waitlistForm">
+            <div class="formRow">
+              <label>
+                Email
+                <input name="email" type="email" placeholder="you@example.com" required />
+              </label>
+              <button class="btn btnPrimary" type="submit">Join beta</button>
+            </div>
+            <p class="fine" id="waitlistMsg" role="status" style="margin-top:10px;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footGrid">
+      <div class="footBrand">
+        <img class="logoImg" src="assets/lastbite.png" alt="LastBite" />
+        <div>
+          <strong>LastBite</strong>
+          <div class="muted">Surplus-only. Impact-first.</div>
+        </div>
+      </div>
+
+      <div class="footLinks">
+        <a href="browse.html">Browse Deals</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="impact.html">Impact</a>
+      </div>
+
+      <div class="fine">© <span id="year"></span> LastBite.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
